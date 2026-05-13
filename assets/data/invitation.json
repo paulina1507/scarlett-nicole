@@ -1,0 +1,167 @@
+{
+  "meta": {
+    "pageTitle": "Bautizo y 1er Año de Scarlett Nicole"
+  },
+  "site": {
+    "couple": "Scarlett Nicole"
+  },
+  "nav": {
+    "left": [
+      {
+        "label": "Inicio",
+        "href": "#hero"
+      },
+      {
+        "label": "Presentación",
+        "href": "#presentation"
+      }
+    ],
+    "right": [
+      {
+        "label": "Ceremonia",
+        "href": "#location"
+      },
+      {
+        "label": "Confirmación",
+        "href": "#rsvp"
+      }
+    ]
+  },
+  "music": {
+    "src": "assets/audio/cancion.mp3",
+    "autoplay": true
+  },
+  "hero": {
+    "pretitle": "Bautizo y 1er Año",
+    "names": "Scarlett Nicole",
+    "date": "2026-06-28T10:00:00",
+    "background": "assets/img/hero.png"
+  },
+  "presentation": {
+    "title": "Nuestra pequeña princesa recibe la bendición de Dios",
+    "parents": [
+      {
+        "names": ["Héctor Suárez", "Siara Magaña"],
+        "note": "Papás"
+      }
+    ],
+    "padrinos": [
+      {
+        "names": ["Marcos Martínez", "Sandra Quintana"],
+        "note": "Madrinas de Bautizo"
+      }
+    ],
+    "text": "Con mucha alegría en nuestros corazones, queremos compartir contigo un día muy especial: el Bautizo y el primer añito de nuestra pequeña princesa Scarlett Nicole. Esperamos contar con tu compañía para celebrar juntos este momento lleno de amor, bendiciones y felicidad.",
+    "icon": "assets/img/cruz.svg"
+  },
+  "gratitude": {
+    "title": "Con gratitud",
+    "text": "Agradecemos a Dios y a cada uno de ustedes por acompañarnos en este día tan importante para nuestra familia."
+  },
+  "location": {
+    "title": "Ceremonia y celebración",
+    "subtitle": "Fecha y ubicación",
+    "dateText": "19 · Abril · 2026",
+    "places": [
+      {
+        "title": "Ceremonia Religiosa",
+        "time": "10:00 AM",
+        "image": "assets/img/ceremonia.png",
+        "place": "Parroquia San José María Escrivá De Balaguer",
+        "address": "Av. Lomas de Roma 319, Lomas del Sur, 45641 Lomas del Sur, Jal.",
+        "map": "https://maps.app.goo.gl/rjUhNyxBwdaxxW4X9"
+      },
+      {
+        "title": "Celebración",
+        "time": "03:00 PM",
+        "image": "assets/img/recepcion.png",
+        "place": "Terraza la Tía",
+        "address": "C. Lerdo de Tejada 67, Los Ocampo, 45640 Tlajomulco de Zúñiga, Jal.",
+        "map": "https://maps.app.goo.gl/cU8k5LKcYMQUPriVA"
+      }
+    ]
+  },
+  "timeline": {
+    "title": "Programa",
+    "items": [
+      {
+        "time": "10:00 AM",
+        "text": "Celebración del Sacramento del Bautismo",
+        "icon": "assets/img/3.svg"
+      },
+      {
+        "time": "03:00 PM",
+        "text": "Recepción",
+        "icon": "assets/img/6.svg"
+      },
+      {
+        "time": "04:00 PM - 06:00 PM",
+        "text": "Comida",
+        "icon": "assets/img/7.svg"
+      },
+      {
+        "time": "06:00 PM - 09:00 PM",
+        "text": "Música en vivo por Amenaza Norteña",
+        "icon": "assets/img/12.svg"
+      }
+    ]
+  },
+  "dresscode": {
+    "title": "Código de Vestimenta",
+    "type": "Formal",
+    "image": "assets/img/9.svg",
+    "menTitle": "",
+    "womenTitle": "",
+    "men": [],
+    "women": [],
+    "note": "Tonos pastel, neutros o suaves"
+  },
+  "gifts": {
+    "title": "Sugerencia de Regalos",
+    "intro": "Lo más importante es compartir este día contigo, pero si deseas obsequiarnos algo, lo recibiremos con mucho cariño.",
+    "options": [
+      {
+        "title": "",
+        "description": "",
+        "type": "link",
+        "url": "",
+        "buttonText": ""
+      },
+      {
+        "title": "",
+        "description": "",
+        "type": "text"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Galería",
+    "type": "images",
+    "items": [
+      "assets/img/gallery/1.jpg",
+      "assets/img/gallery/2.jpg",
+      "assets/img/gallery/3.jpg",
+      "assets/img/gallery/4.jpg",
+      "assets/img/gallery/5.jpg",
+      "assets/img/gallery/6.jpg"
+    ]
+  },
+  "rsvp": {
+    "phone": "523323139789",
+    "title": "Confirmación de Asistencia",
+    "intro": "Nos encantará contar contigo. Por favor confirma tu asistencia.",
+    "fields": {
+      "namePlaceholder": "Nombre completo",
+      "attendancePlaceholder": "¿Podrás acompañarnos?",
+      "attendanceOptions": ["Sí asistiré", "No podré asistir"],
+      "messagePlaceholder": "Mensaje o bendición",
+      "buttonText": "Confirmar por WhatsApp"
+    },
+    "note": "Agradecemos confirmar antes del <strong>01 de junio de 2026</strong>.",
+    "success": "Gracias por confirmar"
+  },
+  "footer": {
+    "names": "Bautizo de Scarlett Nicole",
+    "credits": "Diseñado con amor por Shiny Maker Studio"
+  }
+}
