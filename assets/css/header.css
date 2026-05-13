@@ -8,7 +8,7 @@
   width: 100%;
   z-index: 100;
   background-color: #ffffff;
-  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
 }
 
 .header.scrolled {
@@ -34,6 +34,53 @@
   color: var(--color-primary);
 }
 
+/* Contenedor logo */
+.header-logo {
+  position: relative;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* mini efecto elegante */
+.header:hover .header-crown {
+  transform: translateY(-2px) scale(1.03);
+}
+
+/* Contenedor logo */
+.header-logo {
+  position: relative;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Corona */
+.header-crown {
+  position: absolute;
+
+  top: 8px;
+  right: -48px;
+
+  width: 42px;
+
+  opacity: 0.88;
+
+  pointer-events: none;
+
+  filter: drop-shadow(0 0 8px rgba(212, 175, 55, 0.18));
+
+  transition:
+    transform 0.4s ease,
+    opacity 0.4s ease;
+}
+
+/* mini efecto elegante */
+.header:hover .header-crown {
+  transform: translateY(-2px) scale(1.03);
+}
 /* =========================
    NAV DESKTOP
    ========================= */
@@ -52,7 +99,7 @@
 }
 
 .nav a::after {
-  content: '';
+  content: "";
   position: absolute;
   left: 0;
   bottom: -8px;
@@ -82,7 +129,6 @@
    ===================================================== */
 
 @media (max-width: 768px) {
-
   /* Mostrar botón */
   .menu-toggle {
     display: block;
@@ -99,7 +145,7 @@
     position: fixed;
     inset: 0;
 
-    background: rgba(255,255,255,0.96);
+    background: rgba(255, 255, 255, 0.96);
     backdrop-filter: blur(10px);
 
     display: flex;
@@ -126,6 +172,12 @@
     color: var(--color-primary);
   }
 
+  .header-crown {
+    width: 54px;
+
+    top: 5px;
+    right: -62px;
+  }
 }
 
 /* =====================================================
@@ -133,6 +185,6 @@
    ===================================================== */
 
 .nav {
-  background: rgba(255,255,255,0.96);
+  background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(8px);
 }

@@ -135,7 +135,6 @@
   padding: 1.2rem 1.8rem;
   border-radius: 24px;
 
-  background: rgba(255,255,255,0.08);
   backdrop-filter: blur(10px);
 
   box-shadow:
@@ -147,6 +146,21 @@
   width: fit-content;
   margin-left:auto;
   margin-right:auto;
+  background:
+    rgba(255,245,248,.14);
+
+  border:
+    1px solid rgba(255,255,255,.18);
+
+  backdrop-filter: blur(14px);
+}
+
+.hero-countdown div{
+  background:
+    rgba(255,255,255,.18);
+
+  border:
+    1px solid rgba(255,255,255,.16);
 }
 
 
@@ -244,6 +258,45 @@
   animation: scroll-dot 1.8s infinite;
 }
 
+.hero{
+  position: relative;
+  overflow: hidden;
+}
+
+/* overlay rosita elegante */
+.hero-overlay{
+  background:
+    linear-gradient(
+      rgba(25,18,20,.45),
+      rgba(214,170,180,.18)
+    );
+}
+
+/* destellos */
+.hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+
+  background-image:
+    radial-gradient(circle, rgba(255,255,255,.7) 1px, transparent 1px);
+
+  background-size: 140px 140px;
+
+  opacity:.18;
+
+  animation: sparkleMove 18s linear infinite;
+}
+
+@keyframes sparkleMove{
+  from{
+    transform: translateY(0);
+  }
+
+  to{
+    transform: translateY(-50px);
+  }
+}
 /* =========================
    ACTIVACIÓN (PLANTILLA 1)
    ========================= */

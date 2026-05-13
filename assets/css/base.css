@@ -101,7 +101,7 @@ p {
   font-size: 3rem;
   color: var(--color-gold);
   text-align: center;
-  margin-bottom: var(--space-md);
+  margin-top: 10px;
 }
 
 /* =========================
@@ -150,12 +150,7 @@ p {
 .divider {
   width: 110px;
   height: 2px;
-  background: linear-gradient(
-    to right,
-    #d4af37,
-    #ffcc00,
-    #d4af37
-  );
+  background: linear-gradient(to right, #d4af37, #ffcc00, #d4af37);
   margin: var(--space-md) auto;
   border-radius: 10px;
   box-shadow: 0 0 6px rgba(212, 175, 55, 0.6);
@@ -401,15 +396,27 @@ p {
 
 @media (max-width: 480px) {
   .envelope {
-    transform: scale(0.72);
-    transform-origin: center;
+    width: 320px;
+    height: 180px;
+
+    transform: none;
+  }
+
+  .flap.front {
+    border-width: 90px 160px;
+
+    border-left-color: var(--color-envelope);
+    border-right-color: var(--color-envelope);
+    border-bottom-color: color-mix(in srgb, var(--color-envelope) 92%, black);
+  }
+
+  .flap.top {
+    border-width: 95px 160px;
   }
 
   .seal img {
-    width: 80px;
-    height: 80px;
-    animation: sealIdleMobile 2.8s ease-in-out infinite;
-    filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.25));
+    width: 72px;
+    height: 72px;
   }
 
   @keyframes sealIdleMobile {

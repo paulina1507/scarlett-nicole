@@ -34,7 +34,7 @@
   "hero": {
     "pretitle": "Bautizo y 1er Año",
     "names": "Scarlett Nicole",
-    "date": "2026-06-28T10:00:00",
+    "date": "2026-06-28T12:00:00",
     "background": "assets/img/hero.png"
   },
   "presentation": {
@@ -48,15 +48,15 @@
     "padrinos": [
       {
         "names": ["Marcos Martínez", "Sandra Quintana"],
-        "note": "Madrinas de Bautizo"
+        "note": "Padrinos de Bautizo"
       }
     ],
     "text": "Con mucha alegría en nuestros corazones, queremos compartir contigo un día muy especial: el Bautizo y el primer añito de nuestra pequeña princesa Scarlett Nicole. Esperamos contar con tu compañía para celebrar juntos este momento lleno de amor, bendiciones y felicidad.",
     "icon": "assets/img/cruz.svg"
   },
   "gratitude": {
-    "title": "Con gratitud",
-    "text": "Agradecemos a Dios y a cada uno de ustedes por acompañarnos en este día tan importante para nuestra familia."
+    "title": "Un día de cuento",
+    "text": "Gracias por acompañarnos en este día tan especial y por formar parte de los recuerdos más bonitos de Scarlett Nicole."
   },
   "location": {
     "title": "Ceremonia y celebración",
@@ -65,7 +65,7 @@
     "places": [
       {
         "title": "Ceremonia Religiosa",
-        "time": "10:00 AM",
+        "time": "12:00 PM",
         "image": "assets/img/ceremonia.png",
         "place": "Parroquia San José María Escrivá De Balaguer",
         "address": "Av. Lomas de Roma 319, Lomas del Sur, 45641 Lomas del Sur, Jal.",
@@ -139,11 +139,7 @@
     "type": "images",
     "items": [
       "assets/img/gallery/1.jpg",
-      "assets/img/gallery/2.jpg",
-      "assets/img/gallery/3.jpg",
-      "assets/img/gallery/4.jpg",
-      "assets/img/gallery/5.jpg",
-      "assets/img/gallery/6.jpg"
+      "assets/img/gallery/2.jpg"
     ]
   },
   "rsvp": {
