@@ -8,18 +8,18 @@
   "nav": {
     "left": [
       {
-        "label": "Inicio",
-        "href": "#hero"
-      },
-      {
         "label": "Presentación",
         "href": "#presentation"
+      },
+      {
+        "label": "Ceremonia",
+        "href": "#location"
       }
     ],
     "right": [
       {
-        "label": "Ceremonia",
-        "href": "#location"
+        "label": "Programa",
+        "href": "#timeline"
       },
       {
         "label": "Confirmación",
@@ -61,7 +61,7 @@
   "location": {
     "title": "Ceremonia y celebración",
     "subtitle": "Fecha y ubicación",
-    "dateText": "19 · Abril · 2026",
+    "dateText": "28 · Junio · 2026",
     "places": [
       {
         "title": "Ceremonia Religiosa",
@@ -85,9 +85,14 @@
     "title": "Programa",
     "items": [
       {
-        "time": "10:00 AM",
+        "time": "12:00 PM",
         "text": "Celebración del Sacramento del Bautismo",
         "icon": "assets/img/3.svg"
+      },
+      {
+        "time": "01:00 PM",
+        "text": "Bendición y fotografías",
+        "icon": "assets/img/4.svg"
       },
       {
         "time": "03:00 PM",
@@ -95,14 +100,9 @@
         "icon": "assets/img/6.svg"
       },
       {
-        "time": "04:00 PM - 06:00 PM",
+        "time": "04:00 PM",
         "text": "Comida",
         "icon": "assets/img/7.svg"
-      },
-      {
-        "time": "06:00 PM - 09:00 PM",
-        "text": "Música en vivo por Amenaza Norteña",
-        "icon": "assets/img/12.svg"
       }
     ]
   },
@@ -139,7 +139,10 @@
     "type": "images",
     "items": [
       "assets/img/gallery/1.jpg",
-      "assets/img/gallery/2.jpg"
+      "assets/img/gallery/2.jpg",
+      "assets/img/gallery/3.jpg",
+      "assets/img/gallery/4.jpg",
+      "assets/img/gallery/5.jpg"
     ]
   },
   "rsvp": {
